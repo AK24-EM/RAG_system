@@ -1,0 +1,806 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Project setup and development environment": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439200
+      },
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319453637
+      },
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319884288
+      }
+    ],
+    "2.1 Create data.py with Pydantic models": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439323
+      },
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319897787
+      },
+      {
+        "executionId": "e180ce1a-ec31-4b00-872e-a8113c3eb16c",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796320169729
+      },
+      {
+        "executionId": "e180ce1a-ec31-4b00-872e-a8113c3eb16c",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796320311816
+      }
+    ],
+    "2.2 Add hardcoded default data": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439366
+      },
+      {
+        "executionId": "e180ce1a-ec31-4b00-872e-a8113c3eb16c",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796320318625
+      },
+      {
+        "executionId": "e180ce1a-ec31-4b00-872e-a8113c3eb16c",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796320919458
+      }
+    ],
+    "2.3 Implement CSV/JSON upload validation": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439393
+      },
+      {
+        "executionId": "e180ce1a-ec31-4b00-872e-a8113c3eb16c",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796320319243
+      },
+      {
+        "executionId": "e180ce1a-ec31-4b00-872e-a8113c3eb16c",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796320920263
+      }
+    ],
+    "3.1 Implement Wilson confidence interval": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439435
+      },
+      {
+        "executionId": "e180ce1a-ec31-4b00-872e-a8113c3eb16c",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796320926618
+      },
+      {
+        "executionId": "b2d90f72-8908-4a17-a886-7c34ef7e7671",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796326102131
+      }
+    ],
+    "3.2 Implement stratified allocation with largest-remainder rounding": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439468
+      },
+      {
+        "executionId": "e180ce1a-ec31-4b00-872e-a8113c3eb16c",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796320927259
+      },
+      {
+        "executionId": "b2d90f72-8908-4a17-a886-7c34ef7e7671",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796326103027
+      }
+    ],
+    "3.3 Implement sample size estimation": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439531
+      },
+      {
+        "executionId": "e180ce1a-ec31-4b00-872e-a8113c3eb16c",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796320927776
+      },
+      {
+        "executionId": "b2d90f72-8908-4a17-a886-7c34ef7e7671",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796326103100
+      }
+    ],
+    "3.4 Implement chi-square goodness-of-fit test": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439567
+      },
+      {
+        "executionId": "e180ce1a-ec31-4b00-872e-a8113c3eb16c",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796320928476
+      },
+      {
+        "executionId": "b2d90f72-8908-4a17-a886-7c34ef7e7671",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796326103477
+      }
+    ],
+    "3.5 Implement overlap metrics for leakage detection": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439602
+      },
+      {
+        "executionId": "e180ce1a-ec31-4b00-872e-a8113c3eb16c",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796320928844
+      },
+      {
+        "executionId": "b2d90f72-8908-4a17-a886-7c34ef7e7671",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796326103675
+      }
+    ],
+    "4. Checkpoint - Verify data and statistics layers": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439634
+      },
+      {
+        "executionId": "b2d90f72-8908-4a17-a886-7c34ef7e7671",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796326111527
+      }
+    ],
+    "5.1 Define color scheme constants": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439660
+      },
+      {
+        "executionId": "b2d90f72-8908-4a17-a886-7c34ef7e7671",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796371695065
+      }
+    ],
+    "5.2 Implement chart creation functions": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439690
+      },
+      {
+        "executionId": "b2d90f72-8908-4a17-a886-7c34ef7e7671",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796371695979
+      }
+    ],
+    "5.3 Implement chart theming and configuration": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439716
+      },
+      {
+        "executionId": "b2d90f72-8908-4a17-a886-7c34ef7e7671",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796371696300
+      }
+    ],
+    "6.1 Create app.py with Streamlit configuration": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439758
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375763548
+      }
+    ],
+    "6.2 Implement sidebar navigation and global settings": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439783
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375764097
+      }
+    ],
+    "6.3 Add data upload controls": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439814
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375764650
+      }
+    ],
+    "7.1 Implement overview page rendering": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439847
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375773530
+      }
+    ],
+    "7.2 Add tasks overview table and PDF export": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439880
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375774200
+      }
+    ],
+    "8.1 Implement editable findings table": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439908
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375775101
+      }
+    ],
+    "8.2 Create quality breakdown visualizations": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439938
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375775716
+      }
+    ],
+    "8.3 Calculate and display usable estimate with confidence interval": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439964
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375776370
+      }
+    ],
+    "8.4 Create scaled defects table and takeaway": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319439991
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375776975
+      }
+    ],
+    "9.1 Implement waterfall chart for recall progression": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440055
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375785801
+      }
+    ],
+    "9.2 Create error bar chart with confidence intervals": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440084
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375786442
+      }
+    ],
+    "9.3 Build leakage demonstration panel": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440115
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375787260
+      }
+    ],
+    "9.4 Add inflation explanation panels": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440142
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375787671
+      }
+    ],
+    "10.1 Create coverage comparison table": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440170
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375788212
+      }
+    ],
+    "10.2 Implement grouped and diverging bar charts": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440200
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375789325
+      }
+    ],
+    "10.3 Perform and display chi-square test": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440235
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375790034
+      }
+    ],
+    "10.4 Build stratified allocation planner": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440263
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375790415
+      }
+    ],
+    "10.5 Add coverage bias explanation": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440291
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375791250
+      }
+    ],
+    "11.1 Create pipeline flowchart": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440316
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375791710
+      }
+    ],
+    "11.2 Implement stage expanders with generation prompt": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440348
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375792698
+      }
+    ],
+    "11.3 Build funnel simulator": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440371
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375793313
+      }
+    ],
+    "11.4 Create sample questions table": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440400
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375793916
+      }
+    ],
+    "12.1 Implement sample size calculator": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440432
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375794530
+      }
+    ],
+    "12.2 Generate sample size curve": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440458
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375795100
+      }
+    ],
+    "12.3 Calculate per-topic floor": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440482
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375796159
+      }
+    ],
+    "12.4 Implement release gate check": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440521
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375796260
+      }
+    ],
+    "12.5 Generate release decision note": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440550
+      },
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375796880
+      }
+    ],
+    "13. Checkpoint - Verify all pages render correctly": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440583
+      },
+      {
+        "executionId": "416c363c-74d4-4051-9631-f9aa9b5cc9ac",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375931252
+      }
+    ],
+    "14.1 Implement PDF report generation": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440614
+      },
+      {
+        "executionId": "416c363c-74d4-4051-9631-f9aa9b5cc9ac",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796376507416
+      }
+    ],
+    "14.2 Wire PDF export to Overview page": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440641
+      },
+      {
+        "executionId": "416c363c-74d4-4051-9631-f9aa9b5cc9ac",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796376507785
+      }
+    ],
+    "14.3 Implement CSV exports": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440685
+      },
+      {
+        "executionId": "416c363c-74d4-4051-9631-f9aa9b5cc9ac",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796376508453
+      }
+    ],
+    "14.4 Implement Markdown export": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440725
+      },
+      {
+        "executionId": "416c363c-74d4-4051-9631-f9aa9b5cc9ac",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796376508692
+      }
+    ],
+    "15.1 Setup test infrastructure": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440757
+      },
+      {
+        "executionId": "416c363c-74d4-4051-9631-f9aa9b5cc9ac",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796376515955
+      }
+    ],
+    "15.2 Write unit tests for statistical functions": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440790
+      },
+      {
+        "executionId": "416c363c-74d4-4051-9631-f9aa9b5cc9ac",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796376516592
+      }
+    ],
+    "15.3 Write unit tests for data validation": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440814
+      },
+      {
+        "executionId": "416c363c-74d4-4051-9631-f9aa9b5cc9ac",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796376517117
+      }
+    ],
+    "15.4 Write integration tests for page rendering": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440843
+      },
+      {
+        "executionId": "416c363c-74d4-4051-9631-f9aa9b5cc9ac",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796376517766
+      }
+    ],
+    "15.5 Write tests for export functionality": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440872
+      },
+      {
+        "executionId": "416c363c-74d4-4051-9631-f9aa9b5cc9ac",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796376518588
+      }
+    ],
+    "15.6 Verify test coverage": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440900
+      },
+      {
+        "executionId": "416c363c-74d4-4051-9631-f9aa9b5cc9ac",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796376518734
+      }
+    ],
+    "16.1 Create Dockerfile": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440925
+      },
+      {
+        "executionId": "416c363c-74d4-4051-9631-f9aa9b5cc9ac",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796376865890
+      }
+    ],
+    "16.2 Add Streamlit Cloud configuration": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440954
+      },
+      {
+        "executionId": "416c363c-74d4-4051-9631-f9aa9b5cc9ac",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796376865967
+      }
+    ],
+    "16.3 Update README with deployment instructions": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319440982
+      },
+      {
+        "executionId": "416c363c-74d4-4051-9631-f9aa9b5cc9ac",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796376866618
+      }
+    ],
+    "17. Final checkpoint - End-to-end verification": [
+      {
+        "executionId": "7a78d01a-9a7b-46bf-811b-d0b28afd1199",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796319441043
+      },
+      {
+        "executionId": "416c363c-74d4-4051-9631-f9aa9b5cc9ac",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796376867442
+      }
+    ],
+    "2. Data models and validation layer": [
+      {
+        "executionId": "e180ce1a-ec31-4b00-872e-a8113c3eb16c",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796320920299
+      }
+    ],
+    "3. Statistical utilities foundation": [
+      {
+        "executionId": "b2d90f72-8908-4a17-a886-7c34ef7e7671",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796326103782
+      }
+    ],
+    "5. Visualization engine and chart templates": [
+      {
+        "executionId": "b2d90f72-8908-4a17-a886-7c34ef7e7671",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796371696360
+      }
+    ],
+    "6. Main application entry point": [
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375764737
+      }
+    ],
+    "7. Page 1: Overview": [
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375774232
+      }
+    ],
+    "8. Page 2: Quality Audit": [
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375777057
+      }
+    ],
+    "9. Page 3: Inflation Analysis": [
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375787744
+      }
+    ],
+    "10. Page 4: Coverage Bias": [
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375791294
+      }
+    ],
+    "11. Page 5: Pipeline Design": [
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375793966
+      }
+    ],
+    "12. Page 6: Release Decision": [
+      {
+        "executionId": "4ff1e2e8-b1c3-4c3a-aaf9-92c5d7967a6a",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796375796941
+      }
+    ],
+    "14. Export functionality": [
+      {
+        "executionId": "416c363c-74d4-4051-9631-f9aa9b5cc9ac",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796376508747
+      }
+    ],
+    "15. Testing suite": [
+      {
+        "executionId": "416c363c-74d4-4051-9631-f9aa9b5cc9ac",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796376518769
+      }
+    ],
+    "16. Deployment configuration": [
+      {
+        "executionId": "416c363c-74d4-4051-9631-f9aa9b5cc9ac",
+        "chatSessionId": "sess_01fc88a6-516f-4c92-9958-e7f7b9b76eca",
+        "timestamp": 1796376866688
+      }
+    ]
+  }
+}
